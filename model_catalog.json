@@ -151,6 +151,21 @@
       "owner": "E53klasky",
       "owner_id": 173562962,
       "url": "https://raw.githubusercontent.com/UFcompressor/UFL_MODELS/c336ce9064aa02a1672b483f9f79b4df00cb6272/PDE.pt"
+    },
+    {
+      "name": "TUM-FT",
+      "display_name": "TUM",
+      "description": "FT UF TUM dataset from caesarv3",
+      "filename": "TUM.pt",
+      "sha256": "920ea6200e6ee7e08cf9154f4e94a916b959b75cf7861bac185c11e14f3b902b",
+      "min_dims": 3,
+      "max_dims": 5,
+      "registration_id": 12,
+      "id": "ufl:12@sha256:920ea6200e6ee7e08cf9154f4e94a916b959b75cf7861bac185c11e14f3b902b",
+      "architecture": "caesar-bcrn-v1",
+      "owner": "E53klasky",
+      "owner_id": 173562962,
+      "url": "https://raw.githubusercontent.com/UFcompressor/UFL_MODELS/278ee9fa8144e5ef4ebdb54be79f024f497c428e/TUM.pt"
     }
   ],
   "retired_models": [
