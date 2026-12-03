@@ -136,6 +136,21 @@
       "owner": "E53klasky",
       "owner_id": 173562962,
       "url": "https://raw.githubusercontent.com/UFcompressor/UFL_MODELS/bdb1b1c509a2ca81e65f57927d9f8134239d8828/model_bs120_ep100k.pt"
+    },
+    {
+      "name": "PDEBENCH",
+      "display_name": "PDE",
+      "description": "finetine PDE for UF datasets",
+      "filename": "PDE.pt",
+      "sha256": "8998478b2218eba5b18f2227a6941ba31f6e34a302864d044f6751180affd3a5",
+      "min_dims": 3,
+      "max_dims": 5,
+      "registration_id": 11,
+      "id": "ufl:11@sha256:8998478b2218eba5b18f2227a6941ba31f6e34a302864d044f6751180affd3a5",
+      "architecture": "caesar-bcrn-v1",
+      "owner": "E53klasky",
+      "owner_id": 173562962,
+      "url": "https://raw.githubusercontent.com/UFcompressor/UFL_MODELS/c336ce9064aa02a1672b483f9f79b4df00cb6272/PDE.pt"
     }
   ],
   "retired_models": [
