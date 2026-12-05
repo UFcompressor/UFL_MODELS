@@ -166,6 +166,21 @@
       "owner": "E53klasky",
       "owner_id": 173562962,
       "url": "https://raw.githubusercontent.com/UFcompressor/UFL_MODELS/278ee9fa8144e5ef4ebdb54be79f024f497c428e/TUM.pt"
+    },
+    {
+      "name": "S3D_UFL",
+      "display_name": "S3D",
+      "description": "UFL S3D FT 100k iterations for software x",
+      "filename": "S3D.pt",
+      "sha256": "00ead56964cfe454fae98e699e62ac57613c556dd4c9964d7af97625484cdb97",
+      "min_dims": 3,
+      "max_dims": 5,
+      "registration_id": 13,
+      "id": "ufl:13@sha256:00ead56964cfe454fae98e699e62ac57613c556dd4c9964d7af97625484cdb97",
+      "architecture": "caesar-bcrn-v1",
+      "owner": "E53klasky",
+      "owner_id": 173562962,
+      "url": "https://raw.githubusercontent.com/UFcompressor/UFL_MODELS/a8e6a3c4b5577f4ca75c1241b07f87549daea3ee/S3D.pt"
     }
   ],
   "retired_models": [
