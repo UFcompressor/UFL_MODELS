@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "default_model": "caesar_v2",
+  "default_model": "caesar-v3",
   "models": [
     {
       "name": "caesar_v1",
