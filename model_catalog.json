@@ -168,7 +168,6 @@
       "url": "https://raw.githubusercontent.com/UFcompressor/UFL_MODELS/278ee9fa8144e5ef4ebdb54be79f024f497c428e/TUM.pt"
     },
     {
-    {
       "name": "S3D_UFL",
       "display_name": "S3D",
       "description": "UFL S3D FT 100k iterations for software x",
@@ -198,7 +197,6 @@
       "owner_id": 173562962,
       "url": "https://raw.githubusercontent.com/UFcompressor/UFL_MODELS/23dc040c80f89290c68a4b6c9ea13a466cb35602/HYCOM.pt"
     }
-    }
   ],
   "retired_models": [
     {
@@ -218,3 +216,4 @@
     }
   ]
 }
+  Worked for 2m 3s • 15:47
