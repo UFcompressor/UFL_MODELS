@@ -168,6 +168,7 @@
       "url": "https://raw.githubusercontent.com/UFcompressor/UFL_MODELS/278ee9fa8144e5ef4ebdb54be79f024f497c428e/TUM.pt"
     },
     {
+    {
       "name": "S3D_UFL",
       "display_name": "S3D",
       "description": "UFL S3D FT 100k iterations for software x",
@@ -181,6 +182,22 @@
       "owner": "E53klasky",
       "owner_id": 173562962,
       "url": "https://raw.githubusercontent.com/UFcompressor/UFL_MODELS/a8e6a3c4b5577f4ca75c1241b07f87549daea3ee/S3D.pt"
+    },
+    {
+      "name": "HYCOM_UFL",
+      "display_name": "HYCOM",
+      "description": "UFL HYCOM FT 100k iterations for software x",
+      "filename": "HYCOM.pt",
+      "sha256": "7f07768e27eb45aa17a5dd8d6e953ab68f390586b0a03596224e68dec358a3bf",
+      "min_dims": 3,
+      "max_dims": 5,
+      "registration_id": 14,
+      "id": "ufl:14@sha256:7f07768e27eb45aa17a5dd8d6e953ab68f390586b0a03596224e68dec358a3bf",
+      "architecture": "caesar-bcrn-v1",
+      "owner": "E53klasky",
+      "owner_id": 173562962,
+      "url": "https://raw.githubusercontent.com/UFcompressor/UFL_MODELS/23dc040c80f89290c68a4b6c9ea13a466cb35602/HYCOM.pt"
+    }
     }
   ],
   "retired_models": [
