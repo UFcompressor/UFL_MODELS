@@ -71,7 +71,8 @@ python3 -m unittest discover -s test -v
 | 10 | Xcompact3D-large-TGV-RE3200 (model_bs120_ep100k) | E53klasky | Active | model_bs120_ep100k.pt | 3D–5D | Xcomapct3D fine tune 1025^3 mesh TGV case RE=3200 DNS simualtion  |
 | 11 | PDE (PDEBENCH) | E53klasky | Active | PDE.pt | 3D–5D | finetine PDE for UF datasets |
 | 12 | TUM (TUM-FT) | E53klasky | Active | TUM.pt | 3D–5D | FT UF TUM dataset from caesarv3 |
-| 13 | HYCOM (HYCOM_UFL) | E53klasky | Active | HYCOM.pt | 3D–5D | UFL HYCOM FT 100k iterations for software x |
+| 13 | S3D (S3D_UFL) | E53klasky | Active | S3D.pt | 3D–5D | UFL S3D FT 100k iterations for software x |
+| 14 | HYCOM (HYCOM_UFL) | E53klasky | Active | HYCOM.pt | 3D–5D | UFL HYCOM FT 100k iterations for software x |
 | 7 | RE3200 BS8 100K (re3200_bs8_ep100k) | E53klasky | Removed | model_bs8_ep100k.pt | 3D–5D | CAESAR VAE3D model trained on RE3200 with batch size 8 for 100K iterations |
 
 <!-- END GENERATED MODEL LIST -->
