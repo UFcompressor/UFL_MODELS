@@ -196,6 +196,21 @@
       "owner": "E53klasky",
       "owner_id": 173562962,
       "url": "https://raw.githubusercontent.com/UFcompressor/UFL_MODELS/23dc040c80f89290c68a4b6c9ea13a466cb35602/HYCOM.pt"
+    },
+    {
+      "name": "Hurricane",
+      "display_name": "Hurricane-UFL",
+      "description": "Hurricane dataset ufl npz file 100K itnerations",
+      "filename": "Hurricane-UFL.pt",
+      "sha256": "deef00204571b12769743492e1b5626b04ab33f2f1f252d9c5cff1776fcd1720",
+      "min_dims": 3,
+      "max_dims": 5,
+      "registration_id": 15,
+      "id": "ufl:15@sha256:deef00204571b12769743492e1b5626b04ab33f2f1f252d9c5cff1776fcd1720",
+      "architecture": "caesar-bcrn-v1",
+      "owner": "E53klasky",
+      "owner_id": 173562962,
+      "url": "https://raw.githubusercontent.com/UFcompressor/UFL_MODELS/f2d36e59d627575e629070ca70d2d23588464cb3/Hurricane-UFL.pt"
     }
   ],
   "retired_models": [
