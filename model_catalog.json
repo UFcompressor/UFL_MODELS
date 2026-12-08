@@ -226,6 +226,21 @@
       "owner": "E53klasky",
       "owner_id": 173562962,
       "url": "https://raw.githubusercontent.com/UFcompressor/UFL_MODELS/80d1269d6de688f0e5343d0e5a202987dea573aa/ERA5.pt"
+    },
+    {
+      "name": "E3SM_UFL",
+      "display_name": "E3SM_UFL",
+      "description": "E3SM UFL 100K interations FT for softer X ",
+      "filename": "E3SM.pt",
+      "sha256": "d2b7572343b897843cc3d6f04ad0877cc7da7be180f6c4dc46520e9f58f71a41",
+      "min_dims": 3,
+      "max_dims": 5,
+      "registration_id": 17,
+      "id": "ufl:17@sha256:d2b7572343b897843cc3d6f04ad0877cc7da7be180f6c4dc46520e9f58f71a41",
+      "architecture": "caesar-bcrn-v1",
+      "owner": "E53klasky",
+      "owner_id": 173562962,
+      "url": "https://raw.githubusercontent.com/UFcompressor/UFL_MODELS/67f5289c841725842aae28c5bfc7a13e95682b2c/E3SM.pt"
     }
   ],
   "retired_models": [
