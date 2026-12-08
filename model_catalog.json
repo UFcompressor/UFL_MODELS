@@ -211,6 +211,21 @@
       "owner": "E53klasky",
       "owner_id": 173562962,
       "url": "https://raw.githubusercontent.com/UFcompressor/UFL_MODELS/f2d36e59d627575e629070ca70d2d23588464cb3/Hurricane-UFL.pt"
+    },
+    {
+      "name": "ERA5_UFL",
+      "display_name": "ERA5_UFL",
+      "description": "UFL 100K interations FT for softer X ",
+      "filename": "ERA5.pt",
+      "sha256": "1f405063afdb95ef4b1b0c65661fea1c0a499ee37ee2db7a15f4fb929b785283",
+      "min_dims": 3,
+      "max_dims": 5,
+      "registration_id": 16,
+      "id": "ufl:16@sha256:1f405063afdb95ef4b1b0c65661fea1c0a499ee37ee2db7a15f4fb929b785283",
+      "architecture": "caesar-bcrn-v1",
+      "owner": "E53klasky",
+      "owner_id": 173562962,
+      "url": "https://raw.githubusercontent.com/UFcompressor/UFL_MODELS/80d1269d6de688f0e5343d0e5a202987dea573aa/ERA5.pt"
     }
   ],
   "retired_models": [
