@@ -241,6 +241,21 @@
       "owner": "E53klasky",
       "owner_id": 173562962,
       "url": "https://raw.githubusercontent.com/UFcompressor/UFL_MODELS/67f5289c841725842aae28c5bfc7a13e95682b2c/E3SM.pt"
+    },
+    {
+      "name": "JHTDB_UFL",
+      "display_name": "JHTDB_UFL",
+      "description": "JHTDB_UFL FT model 100K iterations UFL datasets",
+      "filename": "JHTDB_UFL.pt",
+      "sha256": "998248180089c99198036c627d206e75d64daaa99b813ac1d43de7c3e26bbbd4",
+      "min_dims": 3,
+      "max_dims": 5,
+      "registration_id": 18,
+      "id": "ufl:18@sha256:998248180089c99198036c627d206e75d64daaa99b813ac1d43de7c3e26bbbd4",
+      "architecture": "caesar-bcrn-v1",
+      "owner": "E53klasky",
+      "owner_id": 173562962,
+      "url": "https://raw.githubusercontent.com/UFcompressor/UFL_MODELS/156b4c77b6619bb782bc8b784c468e7c94537f90/JHTDB_UFL.pt"
     }
   ],
   "retired_models": [
