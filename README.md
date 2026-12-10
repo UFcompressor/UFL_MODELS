@@ -76,6 +76,7 @@ python3 -m unittest discover -s test -v
 | 15 | Hurricane-UFL (Hurricane) | E53klasky | Active | Hurricane-UFL.pt | 3D–5D | Hurricane dataset ufl npz file 100K itnerations |
 | 16 | ERA5_UFL (ERA5_UFL) | E53klasky | Active | ERA5.pt | 3D–5D | UFL 100K interations FT for softer X  |
 | 17 | E3SM_UFL (E3SM_UFL) | E53klasky | Active | E3SM.pt | 3D–5D | E3SM UFL 100K interations FT for softer X  |
+| 18 | JHTDB_UFL (JHTDB_UFL) | E53klasky | Active | JHTDB_UFL.pt | 3D–5D | JHTDB_UFL FT model 100K iterations UFL datasets |
 | 7 | RE3200 BS8 100K (re3200_bs8_ep100k) | E53klasky | Removed | model_bs8_ep100k.pt | 3D–5D | CAESAR VAE3D model trained on RE3200 with batch size 8 for 100K iterations |
 
 <!-- END GENERATED MODEL LIST -->
